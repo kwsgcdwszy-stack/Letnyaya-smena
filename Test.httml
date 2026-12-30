@@ -1,0 +1,40 @@
+ 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Летняя смена</title>
+<style>
+body {
+  margin: 0;
+  background: #243b30;
+  color: white;
+  font-family: Arial, sans-serif;
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+button {
+  padding: 16px 35px;
+  background: orange;
+  border: none;
+  border-radius: 12px;
+  font-size: 20px;
+}
+</style>
+</head>
+<body>
+<main id="game">
+<h1>Летняя смена</h1>
+<button onclick="start()">Начать игру</button>
+</main>
+<script>
+function start() {
+  document.getElementById('game').innerHTML =
+    '<h1>День первый</h1><p>Добро пожаловать в лагерь!</p>';
+}
+</script>
+</body>
+</html>
